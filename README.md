@@ -12,19 +12,15 @@ For safety reasons, only users with a valid Clerk account set to **admin: true**
 - Uses webhooks to manage user authentication and authorization with Clerk and payment processing with Stripe.
 - Implements a RESTful API with CRUD functionality to handle fetching, creating, updating, and deleting events.
 
-## Authors
+## Author
 
-- [@StefanAiroaie](https://github.com/StefanAiroaie)
-- [@renehellmich](https://github.com/renehellmich)
-- [@cr-eative-dev](https://github.com/cr-eative-dev)
+- [Himanshu Kumar](https://github.com/HITMANSHU07)
 
 ## Demo
 
 https://eventful-jade.vercel.app/
 
-## Screenshots
-
-![App Screenshot](https://res.cloudinary.com/dvmpzbywp/image/upload/v1716813684/portfolio/img/projects/eventful/xwpfmfucfroajo14yenj.png)
+(https://res.cloudinary.com/dvmpzbywp/image/upload/v1716813684/portfolio/img/projects/eventful/xwpfmfucfroajo14yenj.png)
 
 ## Tech Stack
 
