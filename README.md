@@ -16,7 +16,7 @@ For safety reasons, only users with a valid Clerk account set to **admin: true**
 
 - [Himanshu Kumar](https://github.com/HITMANSHU07)
 
-## Demo
+## Demo[link]
 
 https://eventful-jade.vercel.app/
 
