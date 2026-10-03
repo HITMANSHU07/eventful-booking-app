@@ -1,6 +1,6 @@
 import { Document, Schema, model, models } from "mongoose";
 
-export interface IEvent extends Document {
+export interface IEvent extends Omit<Document, "_id"> {
   _id: string;
   title: string;
   description: string;

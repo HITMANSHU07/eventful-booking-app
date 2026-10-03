@@ -20,18 +20,14 @@ import Dropdown from "./Dropdown";
 import { Textarea } from "@/components/ui/textarea";
 import { FileUploader } from "./FileUploader";
 import { useState } from "react";
-import { MapPin } from "lucide-react";
-// import { DatePicker } from "./DatePicker";
+import { DatePicker } from "./DatePicker";
 import { Checkbox } from "@/components/ui/checkbox";
 import { Link } from "lucide-react";
-import { CircleDollarSign, CalendarCheck2, CalendarX2 } from "lucide-react";
+import { CircleDollarSign, CalendarCheck2, CalendarX2, MapPin } from "lucide-react";
 import { useRouter } from "next/navigation";
 import { useUploadThing } from "@/lib/uploadthing";
 import { createEvent, updateEvent } from "@/lib/actions/event.actions";
 import { IEvent } from "@/lib/database/mongoDB/models/event.model";
-
-import DatePicker from "react-datepicker";
-import "react-datepicker/dist/react-datepicker.css";
 
 type EventFormProps = {
   userId: string;
