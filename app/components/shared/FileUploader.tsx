@@ -18,10 +18,15 @@ export function FileUploader({
   onFieldChange,
   setFiles,
 }: FileUploaderProps) {
-  const onDrop = useCallback((acceptedFiles: File[]) => {
-    setFiles(acceptedFiles);
-    onFieldChange(convertFileToUrl(acceptedFiles[0]));
-  }, []);
+  const onDrop = useCallback(
+    (acceptedFiles: File[]) => {
+      setFiles(acceptedFiles);
+      if (acceptedFiles.length > 0) {
+        onFieldChange(convertFileToUrl(acceptedFiles[0]));
+      }
+    },
+    [setFiles, onFieldChange]
+  );
 
   const { getRootProps, getInputProps } = useDropzone({
     onDrop,
@@ -39,7 +44,7 @@ export function FileUploader({
         <div className="flex h-full w-full flex-1 justify-center ">
           <img
             src={imageUrl}
-            alt="image"
+            alt="Event image"
             width={250}
             height={250}
             className="w-full object-cover object-center"

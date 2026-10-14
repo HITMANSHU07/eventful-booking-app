@@ -22,7 +22,7 @@ const Header = () => {
   return (
     <header className="w-full border-b">
       <div className="wrapper flex flex-col gap-6 md:flex-row justify-between items-center">
-        <Link href={"/"} className="flexw-36">
+        <Link href={"/"} className="flex w-36">
           <Image
             src="/assets/images/logo-white.png"
             width={164}

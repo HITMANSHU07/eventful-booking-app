@@ -1,12 +1,10 @@
 import { IEvent } from "@/lib/database/mongoDB/models/event.model";
 import { formatDateTime } from "@/lib/utils";
 import { auth } from "@clerk/nextjs/server";
-import Image from "next/image";
 import Link from "next/link";
 import React from "react";
 import { DeleteConfirmation } from "./DeleteConfirmation";
-import { Pencil } from "lucide-react";
-import { CornerDownRight, FilePenLine, ArrowUpRight } from "lucide-react";
+import { FilePenLine, ArrowUpRight } from "lucide-react";
 
 type CardProps = {
   event: IEvent;

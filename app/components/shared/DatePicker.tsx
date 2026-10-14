@@ -13,6 +13,10 @@ export type DatePickerProps = {
   dateFormat?: string;
   className?: string;
   wrapperClassName?: string;
+  minDate?: Date;
+  maxDate?: Date;
+  disabled?: boolean;
+  isClearable?: boolean;
 };
 
 export function DatePicker({
@@ -24,6 +28,10 @@ export function DatePicker({
   dateFormat = "MM/dd/yyyy hh:mm aa",
   className,
   wrapperClassName,
+  minDate,
+  maxDate,
+  disabled,
+  isClearable,
 }: DatePickerProps) {
   return (
     <ReactDatePicker
@@ -35,6 +43,10 @@ export function DatePicker({
       placeholderText={span}
       wrapperClassName={wrapperClassName}
       className={className}
+      minDate={minDate}
+      maxDate={maxDate}
+      disabled={disabled}
+      isClearable={isClearable}
     />
   );
 }

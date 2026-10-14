@@ -4,7 +4,6 @@ import {
   Sheet,
   SheetContent,
   SheetTrigger,
-  SheetClose,
 } from "@/components/ui/sheet";
 
 import { Separator } from "@/components/ui/separator";

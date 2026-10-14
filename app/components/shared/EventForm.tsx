@@ -8,10 +8,8 @@ import { eventDefaultValues } from "@/constants";
 import {
   Form,
   FormControl,
-  FormDescription,
   FormField,
   FormItem,
-  FormLabel,
   FormMessage,
 } from "@/components/ui/form";
 import { Input } from "@/components/ui/input";
@@ -22,8 +20,13 @@ import { FileUploader } from "./FileUploader";
 import { useState } from "react";
 import { DatePicker } from "./DatePicker";
 import { Checkbox } from "@/components/ui/checkbox";
-import { Link } from "lucide-react";
-import { CircleDollarSign, CalendarCheck2, CalendarX2, MapPin } from "lucide-react";
+import {
+  CircleDollarSign,
+  CalendarCheck2,
+  CalendarX2,
+  MapPin,
+  Link,
+} from "lucide-react";
 import { useRouter } from "next/navigation";
 import { useUploadThing } from "@/lib/uploadthing";
 import { createEvent, updateEvent } from "@/lib/actions/event.actions";
@@ -38,7 +41,6 @@ type EventFormProps = {
 
 const EventForm = ({ userId, type, event, eventId }: EventFormProps) => {
   const [files, setFiles] = useState<File[]>([]);
-  const [startDate, setStartDate] = useState(new Date());
 
   const initialValues =
     event && type === "Update"

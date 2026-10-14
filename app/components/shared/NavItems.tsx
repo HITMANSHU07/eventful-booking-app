@@ -1,14 +1,16 @@
 "use client";
 
 import { headerLinks } from "@/constants";
-import { link } from "fs";
 import { usePathname } from "next/navigation";
 import Link from "next/link";
-import { SheetClose } from "@/components/ui/sheet";
 import React from "react";
 import { Button } from "@/components/ui/button";
 
-const NavItems = (props: any) => {
+type NavItemsProps = {
+  setOpen?: (open: boolean) => void;
+};
+
+const NavItems = ({ setOpen }: NavItemsProps) => {
   const pathname = usePathname();
 
   return (
@@ -24,7 +26,7 @@ const NavItems = (props: any) => {
           >
             <Link
               href={link.route}
-              onClick={props.setOpen ? () => props.setOpen(false) : () => {}}
+              onClick={setOpen ? () => setOpen(false) : undefined}
             >
               <Button
                 variant="outline"
